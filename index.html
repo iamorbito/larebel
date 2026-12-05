@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>la rebel — Bunny's Heart | Edition 01</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg-crimson: #4a0e17;
+        --surface-wine: #380910;
+        --ink-cream: #f8f2ea;
+        --ink-blush: #d6b6b8;
+        --accent-champagne: #e8cfa6;
+      }
+
+      body {
+        background-color: var(--bg-crimson);
+        color: var(--ink-cream);
+        font-family: "Plus Jakarta Sans", sans-serif;
+        background-image: radial-gradient(
+          circle at 50% 0%,
+          rgba(232, 207, 166, 0.14) 0%,
+          rgba(56, 9, 16, 0.85) 75%
+        );
+      }
+
+      .font-luxury {
+        font-family: "Cormorant Garamond", serif;
+      }
+
+      .tabular-nums {
+        font-variant-numeric: tabular-nums;
+      }
+
+      .grain-overlay {
+        position: fixed;
+        inset: 0;
+        pointer-events: none;
+        opacity: 0.04;
+        background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+        z-index: 50;
+      }
+    </style>
+  </head>
+  <body
+    class="min-h-screen flex flex-col items-center justify-between px-6 py-10 sm:py-14 selection:bg-[#E8CFA6] selection:text-[#380910] relative overflow-x-hidden"
+  >
+    <div class="grain-overlay"></div>
+
+    <!-- Top Release Tags -->
+    <header
+      class="w-full max-w-2xl flex items-center justify-between text-[10px] tracking-[0.28em] text-[#D6B6B8] uppercase"
+    >
+      <span>DROP 001 &bull; WORLDWIDE</span>
+      <span class="text-[#E8CFA6]">SMALL BATCH RELEASE</span>
+    </header>
+
+    <!-- Main Centerpiece -->
+    <main
+      class="w-full max-w-lg flex flex-col items-center text-center my-auto py-12"
+    >
+      <!-- Brand Wordmark -->
+      <div class="mb-5">
+        <span
+          class="font-luxury font-normal text-6xl sm:text-8xl tracking-[-0.02em] leading-none text-[#F8F2EA] block lowercase"
+          >la rebel</span
+        >
+        <span
+          class="block font-luxury italic text-xl sm:text-2xl tracking-wide text-[#E8CFA6] mt-2"
+          >Bunny’s Heart ♡</span
+        >
+        <span
+          class="block text-[9px] tracking-[0.34em] text-[#D6B6B8] uppercase mt-3"
+          >CARRY YOUR ERA &bull; HANDBAGS, WORKBAGS &amp; SLINGS</span
+        >
+      </div>
+
+      <!-- Hairline Divider -->
+      <div class="w-12 h-[1px] bg-[#E8CFA6]/40 my-6"></div>
+
+      <!-- Collection Title & Details -->
+      <h1
+        class="font-luxury italic text-2xl sm:text-3xl text-[#F8F2EA] tracking-wide mb-2"
+      >
+        The Winter Edit
+      </h1>
+      <p class="text-[11px] tracking-[0.24em] text-[#E8CFA6] uppercase">
+        27 DECEMBER 2026 &bull; 12:00 PM IST
+      </p>
+      <p
+        class="text-[10px] tracking-[0.2em] text-[#D6B6B8] uppercase mt-2 mb-10"
+      >
+        12 SIGNATURE PIECES &bull; HANDBAGS &bull; WORKBAGS &bull; SLINGS
+      </p>
+
+      <!-- Architectural Countdown -->
+      <div
+        id="countdown-grid"
+        class="grid grid-cols-4 w-full max-w-md border-y border-[#E8CFA6]/25 divide-x divide-[#E8CFA6]/25 py-5 mb-9 bg-[#380910]/40 backdrop-blur-xs"
+      >
+        <div class="flex flex-col items-center px-2">
+          <span
+            id="days"
+            class="font-luxury tabular-nums text-3xl sm:text-5xl font-light text-[#F8F2EA]"
+            >--</span
+          >
+          <span
+            class="text-[9px] tracking-[0.28em] text-[#D6B6B8] uppercase mt-2"
+            >DAYS</span
+          >
+        </div>
+        <div class="flex flex-col items-center px-2">
+          <span
+            id="hours"
+            class="font-luxury tabular-nums text-3xl sm:text-5xl font-light text-[#F8F2EA]"
+            >--</span
+          >
+          <span
+            class="text-[9px] tracking-[0.28em] text-[#D6B6B8] uppercase mt-2"
+            >HOURS</span
+          >
+        </div>
+        <div class="flex flex-col items-center px-2">
+          <span
+            id="mins"
+            class="font-luxury tabular-nums text-3xl sm:text-5xl font-light text-[#F8F2EA]"
+            >--</span
+          >
+          <span
+            class="text-[9px] tracking-[0.28em] text-[#D6B6B8] uppercase mt-2"
+            >MINUTES</span
+          >
+        </div>
+        <div class="flex flex-col items-center px-2">
+          <span
+            id="secs"
+            class="font-luxury tabular-nums text-3xl sm:text-5xl font-light text-[#E8CFA6]"
+            >--</span
+          >
+          <span
+            class="text-[9px] tracking-[0.28em] text-[#D6B6B8] uppercase mt-2"
+            >SECONDS</span
+          >
+        </div>
+      </div>
+
+      <!-- Add to Calendar Link -->
+      <a
+        href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=la+rebel+—+Bunny's+Heart+Drop+001&dates=20261227T063000Z/20261227T073000Z&details=12-piece+limited+collection+of+handbags,+workbags,+and+slings+by+la+rebel."
+        target="_blank"
+        class="text-[10px] tracking-[0.26em] uppercase text-[#E8CFA6] hover:text-[#F8F2EA] border-b border-[#E8CFA6]/40 hover:border-[#F8F2EA] pb-1 transition-all duration-300 mb-12"
+      >
+        + SAVE DROP REMINDER
+      </a>
+
+      <!-- Private Preview Form -->
+      <p class="text-[10px] tracking-[0.24em] text-[#D6B6B8] uppercase mb-4">
+        GET ON THE VIP LIST FOR FIRST DIBS
+      </p>
+      <form
+        id="waitlist-form"
+        class="w-full max-w-md flex flex-col sm:flex-row items-stretch border border-[#E8CFA6]/35 bg-[#380910]/80 focus-within:border-[#E8CFA6] transition-colors duration-300 mb-3"
+      >
+        <input
+          type="hidden"
+          name="access_key"
+          value="0f6016b2-0f58-4d8a-aa15-072c589b0710"
+        />
+        <input
+          type="hidden"
+          name="subject"
+          value="la rebel — Bunny's Heart Early Access Request"
+        />
+        <input
+          type="checkbox"
+          name="botcheck"
+          class="hidden"
+          style="display: none"
+        />
+
+        <input
+          id="email-input"
+          type="email"
+          name="email"
+          required
+          placeholder="your email for early access"
+          class="bg-transparent text-xs tracking-wider text-[#F8F2EA] placeholder-[#B48A8E] px-5 py-3.5 w-full focus:outline-none"
+        />
+        <button
+          id="submit-btn"
+          type="submit"
+          class="bg-[#E8CFA6] hover:bg-[#F8F2EA] text-[#380910] text-[10px] font-medium tracking-[0.24em] uppercase px-6 py-3.5 shrink-0 transition-colors duration-300 cursor-pointer"
+        >
+          UNLOCK EARLY ACCESS
+        </button>
+      </form>
+      <p
+        id="form-status"
+        class="text-[10px] tracking-[0.2em] text-[#E8CFA6] uppercase h-4"
+      ></p>
+    </main>
+
+    <!-- Minimal Footer -->
+    <footer
+      class="w-full max-w-2xl flex flex-col items-center gap-3 text-[10px] tracking-[0.22em] text-[#D6B6B8] uppercase pt-6 border-t border-[#F8F2EA]/15"
+    >
+      <div class="flex items-center gap-7">
+        <a href="#" class="hover:text-[#F8F2EA] transition-colors">LOOKBOOK</a>
+        <a href="#" class="hover:text-[#F8F2EA] transition-colors">INSTAGRAM</a>
+        <a href="#" class="hover:text-[#F8F2EA] transition-colors"
+          >COLLECTION</a
+        >
+      </div>
+      <p>
+        COLLABS &amp; INQUIRIES:
+        <a
+          href="mailto:hello@lazyoriginals.in"
+          class="text-[#E8CFA6] hover:text-[#F8F2EA] transition-colors"
+          >HELLO@LAZYORIGINALS.IN</a
+        >
+      </p>
+      <button
+        onclick="
+          document.getElementById('vip-modal').classList.remove('hidden')
+        "
+        class="text-[9px] tracking-[0.26em] text-[#B48A8E] hover:text-[#E8CFA6] transition-colors mt-1 uppercase cursor-pointer"
+      >
+        SECRET ARCHIVE PASSCODE
+      </button>
+    </footer>
+
+    <!-- Private Preview Passcode Modal -->
+    <div
+      id="vip-modal"
+      class="hidden fixed inset-0 bg-[#26050A]/95 backdrop-blur-sm z-40 flex items-center justify-center px-6"
+    >
+      <div
+        class="w-full max-w-sm border border-[#E8CFA6]/35 bg-[#380910] p-8 text-center relative"
+      >
+        <button
+          onclick="document.getElementById('vip-modal').classList.add('hidden')"
+          class="absolute top-4 right-4 text-xs text-[#D6B6B8] hover:text-[#F8F2EA] cursor-pointer"
+        >
+          ✕
+        </button>
+        <p class="font-luxury italic text-2xl text-[#F8F2EA] mb-1">
+          Bunny’s Heart Vault
+        </p>
+        <p class="text-[9px] tracking-[0.25em] text-[#D6B6B8] uppercase mb-6">
+          ENTER SECRET PASSCODE
+        </p>
+        <input
+          id="passcode-input"
+          type="password"
+          placeholder="••••••"
+          class="w-full bg-[#26050A] border border-[#E8CFA6]/35 focus:border-[#E8CFA6] text-center text-sm tracking-[0.4em] text-[#F8F2EA] py-3 px-4 mb-4 focus:outline-none"
+        />
+        <button
+          onclick="checkPasscode()"
+          class="w-full bg-[#E8CFA6] hover:bg-[#F8F2EA] text-[#380910] text-[10px] font-medium tracking-[0.24em] uppercase py-3 transition-colors cursor-pointer"
+        >
+          ENTER DROP
+        </button>
+        <p
+          id="passcode-msg"
+          class="text-[9px] tracking-[0.2em] text-[#E8CFA6] uppercase mt-3 h-3"
+        ></p>
+      </div>
+    </div>
+
+    <script>
+      // 1. Fixed Target Countdown: 27 Dec 2026, 12:00 PM IST
+      const DROP_DEADLINE = new Date("2026-12-27T12:00:00+05:30").getTime();
+
+      function updateCountdown() {
+        const now = Date.now();
+        const remaining = DROP_DEADLINE - now;
+
+        if (remaining <= 0) {
+          document.getElementById("days").innerText = "00";
+          document.getElementById("hours").innerText = "00";
+          document.getElementById("mins").innerText = "00";
+          document.getElementById("secs").innerText = "00";
+          return;
+        }
+
+        document.getElementById("days").innerText = String(
+          Math.floor(remaining / (1000 * 60 * 60 * 24)),
+        ).padStart(2, "0");
+        document.getElementById("hours").innerText = String(
+          Math.floor((remaining / (1000 * 60 * 60)) % 24),
+        ).padStart(2, "0");
+        document.getElementById("mins").innerText = String(
+          Math.floor((remaining / 1000 / 60) % 60),
+        ).padStart(2, "0");
+        document.getElementById("secs").innerText = String(
+          Math.floor((remaining / 1000) % 60),
+        ).padStart(2, "0");
+      }
+
+      updateCountdown();
+      setInterval(updateCountdown, 1000);
+
+      // 2. Email Collection via Web3Forms
+      const form = document.getElementById("waitlist-form");
+      const submitBtn = document.getElementById("submit-btn");
+      const statusText = document.getElementById("form-status");
+
+      form.addEventListener("submit", async (e) => {
+        e.preventDefault();
+        submitBtn.disabled = true;
+        submitBtn.innerText = "ADDING YOU...";
+        statusText.innerText = "";
+
+        const formData = new FormData(form);
+        const json = JSON.stringify(Object.fromEntries(formData));
+
+        try {
+          const response = await fetch("https://api.web3forms.com/submit", {
+            method: "POST",
+            headers: {
+              "Content-Type": "application/json",
+              Accept: "application/json",
+            },
+            body: json,
+          });
+          const result = await response.json();
+
+          if (result.success) {
+            submitBtn.innerText = "YOU'RE IN ♡";
+            statusText.innerText = "YOU'RE ON THE VIP EARLY ACCESS LIST.";
+            form.reset();
+          } else {
+            submitBtn.innerText = "RETRY";
+            statusText.innerText = "SOMETHING WENT WRONG. TRY AGAIN.";
+          }
+        } catch (err) {
+          submitBtn.innerText = "RETRY";
+          statusText.innerText = "CONNECTION INTERRUPTED. PLEASE RETRY.";
+        } finally {
+          submitBtn.disabled = false;
+        }
+      });
+
+      // 3. Client Passcode Handler
+      function checkPasscode() {
+        const val = document.getElementById("passcode-input").value;
+        const msg = document.getElementById("passcode-msg");
+        if (val === "REBEL01") {
+          msg.innerText = "ACCESS GRANTED — OPENING VAULT...";
+          // window.location.href = "/private-catalogue.html";
+        } else {
+          msg.innerText = "WRONG CODE — TRY AGAIN";
+        }
+      }
+    </script>
+  </body>
+</html>
